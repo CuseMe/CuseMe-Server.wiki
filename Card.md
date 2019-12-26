@@ -35,5 +35,5 @@
 | cardCnt | Int | 카드 클릭 횟수 | 
 | visible | Boolean  | 카드 노출 여부 | 
 | serialNum | Int | 카드 일련번호 |
-| uuid | String | 유저 식별번호(FK) | 
+| uuid | String | 유저 식별자(FK) | 
 
