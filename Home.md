@@ -6,4 +6,4 @@ BASE URL
 ---------------------- 
 
 ### [CARD](https://github.com/CuseMe/CuseMe-Server/wiki/Card)
-### [USER](https://github.com/SOPT-hapdong/SEVER/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%B8%EA%B8%B0%EA%B8%80)
+### [USER](https://github.com/CuseMe/CuseMe-Server/wiki/User)
