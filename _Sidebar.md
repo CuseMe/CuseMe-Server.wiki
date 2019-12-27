@@ -2,7 +2,7 @@
 
 - 유저(User)
 
-    - [앱 실행]
-    - [보호자 모드로 로그인]
-    - [비밀번호 변경]
-    - [보호자 전화번호 변경]
+    - [앱 실행](https://github.com/CuseMe/CuseMe-Server/wiki/앱-실행)
+    - [보호자 모드로 로그인](https://github.com/CuseMe/CuseMe-Server/wiki/보호자-모드로-로그인)
+    - [비밀번호 변경](https://github.com/CuseMe/CuseMe-Server/wiki/비밀번호-변경)
+    - [보호자 전화번호 변경](https://github.com/CuseMe/CuseMe-Server/wiki/보호자-전화번호-변경)
