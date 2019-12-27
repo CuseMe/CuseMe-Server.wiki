@@ -6,7 +6,6 @@ localhost:3000/
 ---------------------- 
 # 카드(Card)
 
-### [CARD](https://github.com/CuseMe/CuseMe-Server/wiki/Card)
 
 # 유저(User)
 ### [앱 실행](https://github.com/CuseMe/CuseMe-Server/wiki/앱-실행)
