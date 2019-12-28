@@ -7,6 +7,7 @@ localhost:3000/
 # 카드(Card)
 ### [카드 전체 조회](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회)
 ### [카드 상세 조회](https://github.com/CuseMe/CuseMe-Server/wiki/카드-상세-조회)
+### [카드 전체 조회(장애인용)](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회-장애인용)
 ### [카드 추가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-추가)
 ### [카드 상세 수정](https://github.com/CuseMe/CuseMe-Server/wiki/카드-상세-수정)
 ### [카드 삭제](https://github.com/CuseMe/CuseMe-Server/wiki/카드-삭제)
