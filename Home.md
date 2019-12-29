@@ -12,7 +12,7 @@ localhost:3000/
 ### [✔️카드 상세 수정](https://github.com/CuseMe/CuseMe-Server/wiki/카드-상세-수정)
 ### [✔️카드 삭제](https://github.com/CuseMe/CuseMe-Server/wiki/카드-삭제)
 ### [✔️카드 다운받기](https://github.com/CuseMe/CuseMe-Server/wiki/카드-다운받기)
-### [카드 클릭 횟수 증가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-클릭-횟수-증가)
+### [✔️카드 클릭 횟수 증가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-클릭-횟수-증가)
 ### [카드 배열 수정](https://github.com/CuseMe/CuseMe-Server/wiki/카드-배열-수정)
 
 # 유저(User)
