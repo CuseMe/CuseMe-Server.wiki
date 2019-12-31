@@ -5,7 +5,7 @@
 	- [카드 전체 조회(장애인용)](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회-장애인용)
     - [카드 추가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-추가)
     - [카드 상세 수정](https://github.com/CuseMe/CuseMe-Server/wiki/카드-상세-수정)
- - [카드 전체 수정](https://github.com/CuseMe/CuseMe-Server/wiki/%EC%B9%B4%EB%93%9C-%EC%A0%84%EC%B2%B4--%EC%88%98%EC%A0%95)
+    - [카드 전체 수정](https://github.com/CuseMe/CuseMe-Server/wiki/%EC%B9%B4%EB%93%9C-%EC%A0%84%EC%B2%B4--%EC%88%98%EC%A0%95)
     - [카드 삭제](https://github.com/CuseMe/CuseMe-Server/wiki/카드-삭제)
     - [카드 다운받기](https://github.com/CuseMe/CuseMe-Server/wiki/카드-다운받기)
     - [카드 클릭순 조회](https://github.com/CuseMe/CuseMe-Server/wiki/카드-클릭순-조회)
