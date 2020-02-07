@@ -14,6 +14,7 @@ BASE URL
 ### [✔️카드 삭제](https://github.com/CuseMe/CuseMe-Server/wiki/카드-삭제)
 ### [✔️카드 다운받기](https://github.com/CuseMe/CuseMe-Server/wiki/카드-다운받기)
 ### [✔️카드 클릭 횟수 증가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-클릭-횟수-증가)
+### [✔️카드 개별 숨김]()
 
 
 # 유저(User)
