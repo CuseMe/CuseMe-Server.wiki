@@ -1,6 +1,6 @@
 - 카드(Card)
 
-    - [카드 전체 조회(보호자용)](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회-보호자용)
+    - [카드 전체 조회(보호자용)](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회)
     - [카드 상세 조회](https://github.com/CuseMe/CuseMe-Server/wiki/카드-상세-조회)
 	- [카드 전체 조회(장애인용)](https://github.com/CuseMe/CuseMe-Server/wiki/카드-전체-조회-장애인용)
     - [카드 추가](https://github.com/CuseMe/CuseMe-Server/wiki/카드-추가)
